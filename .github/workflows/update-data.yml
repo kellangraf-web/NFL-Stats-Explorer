@@ -3,8 +3,7 @@
 name: Update data and deploy
 
 on:
-  schedule:
-    - cron: "17 11 * * *"     # daily, 11:17 UTC (~4-5 AM in Colorado), after nflverse's overnight refresh
+  # Scheduled by the github-job-scheduler Cloudflare Worker (workflow_dispatch), not GitHub cron.
   workflow_dispatch:           # adds a "Run workflow" button for manual updates
   push:
     branches: [main]           # redeploy when you edit the page yourself
