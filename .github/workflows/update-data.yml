@@ -42,7 +42,7 @@ jobs:
             echo "No new games - nothing to commit."
           else
             git config user.name  "github-actions[bot]"
-            git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add players.json games.json
             git commit -m "Update stats ($(date -u +%Y-%m-%d))"
             git pull --rebase origin main   # pick up anything pushed meanwhile
